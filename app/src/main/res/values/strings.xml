@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Comm</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Hello!</string>
+    <string name="home_subtitle">Let\'s practice your skills today</string>
+    <string name="home_today_topic">Today\'s Topic</string>
+    <string name="home_practice_prompt">Practice real job interview questions and get instant feedback to boost your confidence and delivery.</string>
+    <string name="home_start_training">Start Training</string>
+    <string name="home_search_hint">Search topics...</string>
+    <string name="home_recommended">Recommended for you</string>
+    <string name="home_category_job_interview">Job Interview</string>
+    <string name="home_category_casual_talk">Casual Talk</string>
+    <string name="home_topics_count">%1$d Topics</string>
+
+    <!-- Learn Screen -->
+    <string name="learn_title">Learning Center</string>
+    <string name="learn_subtitle">Master your communication skills</string>
+    <string name="learn_search_hint">Search lessons...</string>
+    <string name="learn_popular_courses">Popular Courses</string>
+    <string name="learn_quick_tips">Quick Tips</string>
+    <string name="learn_course_info">%1$d Lessons • %2$s</string>
+    <string name="learn_tip_eye_contact">Eye Contact</string>
+    <string name="learn_tip_active_listening">Active Listening</string>
+
+    <!-- Progress Screen -->
+    <string name="progress_title">Your Progress</string>
+    <string name="progress_subtitle">Tracking your improvement over time</string>
+    <string name="progress_overall_improvement">Overall Improvement</string>
+    <string name="progress_time_range">Since you started 2 weeks ago</string>
+    <string name="progress_performance_trends">Performance Trends</string>
+    <string name="progress_key_metrics">Key Metrics</string>
+    <string name="progress_metric_confidence">Confidence</string>
+    <string name="progress_metric_clarity">Clarity</string>
+    <string name="progress_metric_pacing">Pacing</string>
+    <string name="progress_metric_body_language">Body Language</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_name">Daniel Martin</string>
+    <string name="profile_status">The Steady Communicator</string>
+    <string name="profile_edit">Edit</string>
+    <string name="profile_section_goals">Communication Goals</string>
+    <string name="profile_goal_vocabulary">Vocabulary</string>
+    <string name="profile_goal_articulation">Articulation</string>
+    <string name="profile_goal_clarity">Clarity</string>
+    <string name="profile_goal_pacing">Pacing</string>
+    <string name="profile_goal_filler_words">Filler Words</string>
+    <string name="profile_section_preferences">Session Preferences</string>
+    <string name="profile_item_reminders">Practice reminders</string>
+    <string name="profile_item_voice_feedback">Voice feedbacks</string>
+    <string name="profile_section_settings">App Settings</string>
+    <string name="profile_item_notifications">Notifications</string>
+    <string name="profile_item_language">Language</string>
+    <string name="profile_item_dark_mode">Dark Mode</string>
+    <string name="profile_item_subscription">Subscription</string>
+    <string name="profile_section_support">Support</string>
+    <string name="profile_item_contact">Contact</string>
+    <string name="profile_item_terms">Terms &amp; Privacy</string>
+    <string name="profile_item_about">About</string>
+    <string name="profile_logout">Logout</string>
+</resources>
